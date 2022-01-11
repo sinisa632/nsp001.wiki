@@ -1,0 +1,1 @@
+# [[Međutim]], [[zemlja je bila pusta i bezoblična]], [[i tama se prostirala nad bezdanom]], [[a Duh Božiji je lebdeo nad vodama]].  [[00002]]
