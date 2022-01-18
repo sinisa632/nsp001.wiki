@@ -1,0 +1,1 @@
+# [[z]][[apovednicima]] [[zapovednicim]][[a]]
