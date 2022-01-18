@@ -1,1 +1,1 @@
-# [Z](https://github.com/sinisa632/index/wiki/z)[[apisano]] [[Zapisan]][[o]]
+# [Z](https://github.com/sinisa632/index/wiki/z)[[apisano]] [[Zapisan]][o](https://github.com/sinisa632/index/wiki/o)
