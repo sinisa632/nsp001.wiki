@@ -1,0 +1,1 @@
+# [[za svaki]] [[narod njegovim jezikom]]
