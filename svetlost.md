@@ -1,0 +1,1 @@
+# [[s]][[vetlost]] [[svetlos]][[t]]
